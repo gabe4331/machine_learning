@@ -1,0 +1,9 @@
+personal-ai-assistant/
+│
+├── task2_memory.py
+├── task3_pdf_assistant.py
+├── documents/
+│   └── your-document.pdf
+│
+├── .gitignore
+└── README.md
